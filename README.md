@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá! 👋 Eu sou a Thay
 
-<!--
-**thayanacleto/thayanacleto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação  
+💻 Apaixonada por programação: Python, Java, JavaScript, HTML e CSS  
+👩‍🏫 Instrutora de Informática, sempre compartilhando conhecimento  
+🐾 Amante de pets: gatos, cachorros e minha calopsita  
 
-Here are some ideas to get you started:
+## 🔭 Atualmente
+- Estudando Ciência da Computação e desenvolvendo projetos práticos  
+- Criando mini apps e sites para aprender HTML, CSS e JS  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Habilidades
+- Python (scripts, mini apps, lógica de programação)  
+- Java (aprendizado e projetos acadêmicos)  
+- Web (HTML, CSS, JavaScript)  
+- Git e GitHub (controle de versão, organização de projetos)  
+
+## 📫 Contato
+- [LinkedIn](https://www.linkedin.com/in/thaynaraanacleto/)  
+- [E-mail](thaynaraaanacleto@gmail.com)  
+
+## 💡 Meus projetos
+- Sites simples em HTML/CSS  
+- Projetos acadêmicos em Java
